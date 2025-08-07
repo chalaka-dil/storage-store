@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>storageStore - Storage Solutions Hub</title>
+    <!-- Bootstrap CSS Link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" integrity="sha512-dPXYcDub/aeb08c63jRq/k6GaKccl256JQy/AnOq7CAnEZ9FzSL9wSbcZkMp4R26vBsMLFYH4kQ67/bbV8XaCQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'poppins', sans-serif;
+        }
+
+        /* Add your additional styles here */
+
+        .hero-section {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("hero-image.jpg");
+            /* background: url('hero-image.jpg') center/cover no-repeat; */
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-size: cover;
+            color: #fff;
+            height: 800px;
+            text-align: center;
+            padding-top: 35px;
+            display: flex;
+            flex-direction: column;
+            margin: 0;
+            gap: 200px;
+
+        }
+        .hero-container{
+
+        }
+        .hero-section h1 {
+            
+            margin-bottom: 20px;
+        }
+
+        .hero-section p {
+            font-size: 1.2em;
+            margin-bottom: 40px;
+        }
+        p{
+            color: black;
+        }
+        .btn-primary {
+            background-color: #007bff;
+            border-color: #007bff;
+        }
+
+        .btn-primary:hover {
+            background-color: #0056b3;
+            border-color: #0056b3;
+        }
+        
+        .logo-s{
+            color: #0056b3;
+            font-size: x-large;
+        }
+        .navbar-brand{
+            font-weight: 700;
+            font-size: larger;
+        }
+        .product-categories-section{
+            margin-top: 50px;
+        }
+        
+        .navbar-toggler-icon {
+          background-color: #ffffff; /* Change the color of the lines in the toggler button */
+        }
+        
+        .hero-container h1{
+            font-size: 70px;
+        }
+        .navbar-collapse{
+            gap: 10px;
+        }
+        .navbar{
+            margin: 0;
+            justify-content: center;
+        }
+        .shop-btn{
+            width: 220px;
+            height: 40px;
+        }
+        .shop-btn {
+          /* background-color: #4CAF50;
+          border: none;
+          color: white;
+          padding: 10px 20px;
+          text-align: center;
+          text-decoration: none;
+          display: inline-block;
+          font-size: 16px;
+          margin: 20px; */
+          cursor: pointer;
+          border-radius: 5px;
+          transition: background-color 0.3s ease;
+          box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+
+        }
+        .shop-btn:active{
+          scale: 98%;
+        }
+        .shop-btn:hover {
+          background-color: #0054ad;
+        }
+        .shop-btn span {
+          cursor: pointer;
+          display: inline-block;
+          position: relative;
+          transition: 0.5s;
+        }
+
+        .shop-btn span:after {
+          content: '\00bb';
+          position: absolute;
+          opacity: 0;
+          top: 0;
+          right: -20px;
+          transition: 0.5s;
+        }
+
+        .shop-btn:hover span {
+          padding-right: 25px;
+        }
+
+        .shop-btn:hover span:after {
+          opacity: 1;
+          right: 0;
+        }
+        /* Add your additional styles here */
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+
+
+
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <nav  class="navbar navbar-expand-lg navbar-light .bg-transparent">
+            <div class="container">
+                <a class="navbar-brand text-white fw-bolder fs-2" href="#">storage<span class="logo-s fw-bolder">S</span>tore</a>
+                <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item ">
+                            <a class="nav-link text-white fs-4" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white fs-4" href="#">Shop</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white fs-4" href="#">Categories</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white fs-4" href="#">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white fs-4" href="#">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="d-flex align-items-center">
+                    <!-- Search Icon -->
+                    <span class="me-3">
+                        <i class="bi bi-search fs-4"></i>
+                    </span>
+                    <!-- Cart Icon using Font Awesome -->
+                    <span class="me-3">
+                        <i class="bi bi-cart3 fs-4"></i>
+                    </span>
+                    <!-- Login Button -->
+                    <button class="btn btn-primary">Login</button>
+                </div>
+            </div>
+        </nav>
+        <div class="hero-container">
+            <h1 class="fw-bolder ">Unlock Limitless Storage Possibilities</h1>
+            <p class="fw-bolder">Explore our range of cutting-edge storage solutions for computers, phones, and cameras.</p>
+            <a href="#" class="btn btn-primary shop-btn"><span>Shop Now</span></a>
+            
+        </div>
+    </section>
+
+    <!-- Add your additional sections here -->
+
+    <!-- Product Categories Section -->
+    <section class="product-categories-section">
+        <div class="container">
+            <h2 class="text-center mb-5">Explore Our Product Categories</h2>
+            <div class="row">
+                
+                <!-- Product Item 1 -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <!-- Product Card Structure (Duplicate for Each Product) -->
+                <div class="card">
+                    <img src="product1.jpg" class="card-img-top" alt="Product 1">
+                    <div class="card-body">
+                        <h5 class="card-title">High-Speed Pendrive</h5>
+                        <p class="card-text">Store and transfer files quickly with our latest pendrive.</p>
+                        <p class="card-price">$19.99</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Item 2 -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <!-- Product Card Structure (Duplicate for Each Product) -->
+                <div class="card">
+                    <img src="product2.jpg" class="card-img-top" alt="Product 2">
+                    <div class="card-body">
+                        <h5 class="card-title">1TB External HDD</h5>
+                        <p class="card-text">Ample storage for your data needs with our reliable external HDD.</p>
+                        <p class="card-price">$79.99</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Item 3 -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <!-- Product Card Structure (Duplicate for Each Product) -->
+                <div class="card">
+                    <img src="product3.jpg" class="card-img-top" alt="Product 3">
+                    <div class="card-body">
+                        <h5 class="card-title">500GB SSD</h5>
+                        <p class="card-text">Boost your system's speed and performance with our high-capacity SSD.</p>
+                        <p class="card-price">$129.99</p>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+
+                
+
+        
+
+        </div>
+    </section>
+
+        <!-- Featured Products Section -->
+    <section class="featured-products-section bg-light py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Featured Products</h2>
+            <div class="row">
+
+                <!-- Featured Product 1 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card">
+                        <img src="featured-product1.jpg" class="card-img-top" alt="Featured Product 1">
+                        <div class="card-body">
+                            <h5 class="card-title">High-Speed Pendrive</h5>
+                            <p class="card-text">Store and transfer files quickly with our latest pendrive.</p>
+                            <p class="card-price">$19.99</p>
+                            <a href="#" class="btn btn-primary">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Featured Product 2 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card">
+                        <img src="featured-product2.jpg" class="card-img-top" alt="Featured Product 2">
+                        <div class="card-body">
+                            <h5 class="card-title">1TB External HDD</h5>
+                            <p class="card-text">Ample storage for your data needs with our reliable external HDD.</p>
+                            <p class="card-price">$79.99</p>
+                            <a href="#" class="btn btn-primary">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Featured Product 3 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card">
+                        <img src="featured-product3.jpg" class="card-img-top" alt="Featured Product 3">
+                        <div class="card-body">
+                            <h5 class="card-title">500GB SSD</h5>
+                            <p class="card-text">Boost your system's speed and performance with our high-capacity SSD.</p>
+                            <p class="card-price">$129.99</p>
+                            <a href="#" class="btn btn-primary">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About Us Section -->
+    <section class="about-us-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">About Us</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <img src="about-us-image.png" class="img-fluid rounded" alt="About Us Image">
+                </div>
+                <div class="col-md-6">
+                    <h3>Who We Are</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed gravida turpis nec odio consectetur,
+                        sit amet dapibus metus congue. Nunc eu arcu vel nisi commodo ullamcorper. Fusce sodales
+                        sollicitudin est, eu aliquam velit ullamcorper vel. Sed vulputate rhoncus felis, et ullamcorper
+                        justo ultricies vel.</p>
+
+                    <h3>Our Mission</h3>
+                    <p>At storageStore, our mission is to provide cutting-edge storage solutions that meet the evolving
+                        needs of our customers. We strive to offer high-quality products, exceptional customer service,
+                        and a seamless shopping experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section class="contact-section py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Contact Form -->
+                <div class="col-md-6">
+                    <h2 class="mb-4">Contact Us</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Your Name</label>
+                            <input type="text" class="form-control" id="name" placeholder="Enter your name">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Your Email</label>
+                            <input type="email" class="form-control" id="email" placeholder="Enter your email">
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Your Message</label>
+                            <textarea class="form-control" id="message" rows="4" placeholder="Type your message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="col-md-6">
+                    <h2 class="mb-4">Contact Information</h2>
+                    <p><strong>Phone:</strong> +1 (123) 456-7890</p>
+                    <p><strong>Email:</strong> info@storagestore.com</p>
+                    <p><strong>Address:</strong> 123 Storage Street, Cityville, State, Zip Code</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Footer Section -->
+<footer class="footer-section bg-dark text-light py-4">
+    <div class="container">
+        <div class="row">
+            <!-- Navigation Links -->
+            <div class="col-md-4">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Social Media Icons -->
+            <div class="col-md-4">
+                <h5>Connect with Us</h5>
+                <ul class="list-inline">
+                    <li class="list-inline-item"><a href="#" target="_blank"><i class="bi bi-facebook"></i></a></li>
+                    <li class="list-inline-item"><a href="#" target="_blank"><i class="bi bi-twitter"></i></a></li>
+                    <li class="list-inline-item"><a href="#" target="_blank"><i class="bi bi-instagram"></i></a></li>
+                    <li class="list-inline-item"><a href="#" target="_blank"><i class="bi bi-linkedin"></i></a></li>
+                </ul>
+            </div>
+
+            <!-- Newsletter Subscription -->
+            <div class="col-md-4">
+                <h5>Subscribe to Our Newsletter</h5>
+                <form>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control" placeholder="Enter your email" aria-label="Enter your email" aria-describedby="button-addon2">
+                        <button class="btn btn-primary" type="button" id="button-addon2">Subscribe</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+    <!-- Bootstrap JS and Popper.js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+</body>
+
+</html>
